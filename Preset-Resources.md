@@ -1,0 +1,2 @@
+The following places have presets that you can copy and import into the plugin.  These are all third parties, and I cannot guarantee anything other than that they had useful presets when I added the site to this list.
+* Em-Six has graciously created [a wiki with presets for common strats](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki)
